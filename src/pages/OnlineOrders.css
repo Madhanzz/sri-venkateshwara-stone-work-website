@@ -389,3 +389,157 @@
   cursor: wait;
   opacity: 0.7;
 }
+/* Additional styles for 100% Shop */
+@media (min-width: 701px) {
+  #shop .shop-heading h1 {
+    font-size: clamp(53px, 7.5vw, 80px);
+  }
+
+  #shop .shop-heading .eyebrow {
+    font-size: 11px;
+  }
+
+  #shop .shop-heading > p:last-child {
+    max-width: 650px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 701px) {
+  #shop .shop-collection-grid {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 80px));
+    transform: translateX(-50%);
+    gap: 22px;
+  }
+
+  #shop .shop-collection-card {
+    min-height: 288px;
+    padding: 31px;
+  }
+   .shop-collection-photo {
+    height: 275px;
+  }
+
+}
+@media (min-width: 1200px) {
+  #shop .shop-heading {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 80px));
+    box-sizing: border-box;
+    transform: translateX(-50%);
+  }
+}
+@media (min-width: 701px) {
+  #shop .shop-card-link {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 701px) {
+  #shop .shop-collection-content h2 {
+    font-size: 22px;
+  }
+
+  #shop .shop-collection-content p {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 801px) {
+  #shop .shop-breadcrumb {
+    font-size: 14px;
+  }
+
+  #shop .shop-product-info h2 {
+    font-size: 26px;
+  }
+
+  #shop .shop-product-info > p {
+    font-size: 15px;
+  }
+
+  #shop .shop-product-info label {
+    font-size: 12px;
+  }
+
+  #shop .shop-product-info select {
+    font-size: 15px;
+  }
+
+  #shop .shop-price del {
+    font-size: 16px;
+  }
+
+  #shop .shop-price strong {
+    font-size: 24px;
+  }
+
+  #shop .shop-order-button {
+    font-size: 13px;
+  }
+}
+@media (min-width: 1200px) {
+  #shop .shop-product-grid {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 80px));
+    transform: translateX(-50%);
+    gap: 25px;
+    margin-top: 19px;
+  }
+
+  #shop .shop-product-image {
+    height: 306px;
+  }
+
+  #shop .shop-product-info {
+    padding: 24px;
+  }
+  #shop .shop-product-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+}
+@media (min-width: 1200px) {
+  #shop .shop-order-form-section {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 80px));
+    box-sizing: border-box;
+    padding: 38px;
+    transform: translateX(-50%);
+  }
+
+  #shop .shop-order-form {
+    gap: 22px;
+    margin-top: 30px;
+  }
+
+  #shop .shop-order-form label {
+    font-size: 12px;
+  }
+
+  #shop .shop-order-form input,
+  #shop .shop-order-form textarea {
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  #shop .shop-order-form .shop-order-button {
+    min-width: 275px;
+    padding: 18px 20px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 1200px) {
+  #shop .shop-breadcrumb {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 80px));
+    box-sizing: border-box;
+    transform: translateX(-50%);
+  }
+}

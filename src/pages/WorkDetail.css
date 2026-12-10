@@ -317,3 +317,61 @@
 .work-thumbnail img {
   border-radius: 10px;
 }
+
+
+@media (min-width: 761px) {
+  .work-breadcrumb {
+    font-size: 14px;
+  }
+
+  .work-detail-heading .eyebrow {
+    font-size: 11px;
+  }
+
+  .work-detail-heading h1 {
+    font-size: clamp(53px, 7.5vw, 80px);
+  }
+
+  .detail-enquiry-link {
+    font-size: 16px;
+  }
+
+  .detail-enquiry-link span,
+  .thumbnail-count {
+    font-size: 13px;
+  }
+
+  .work-enquiry p {
+    font-size: 16px;
+  }
+
+  .work-enquiry a {
+    font-size: 13px;
+  }
+}
+@media (min-width: 1200px) {
+  .work-thumbnails {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 48px));
+    transform: translateX(-50%);
+    gap: 20px;
+  }
+}
+@media (min-width: 1200px) {
+  .work-breadcrumb,
+  .work-detail-heading {
+    position: relative;
+    left: 50%;
+    width: min(125%, calc(100vw - 48px));
+    box-sizing: border-box;
+    transform: translateX(-50%);
+  }
+}
+.work-enquiry {
+  position: relative;
+  left: 50%;
+  width: min(125%, calc(100vw - 48px));
+  box-sizing: border-box;
+  transform: translateX(-50%);
+}
