@@ -1255,3 +1255,17 @@ h1 em,h2 em { color:var(--rust); font-weight:500; }
     font-size: 24px;
   }
 }
+@media (min-width: 701px) {
+  .footer-updated .footer-tagline {
+    font-size: 15px !important;
+  }
+
+  .footer-updated .footer-contact-list a,
+  .footer-updated .footer-contact-list span {
+    font-size: 14px !important;
+  }
+
+  .footer-updated .footer-copyright {
+    font-size: 12px !important;
+  }
+}
