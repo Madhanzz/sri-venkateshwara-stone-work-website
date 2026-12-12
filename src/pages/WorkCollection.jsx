@@ -24,7 +24,7 @@ const products = [
     type: "Architectural",
     category: "architectural",
     number: "03",
-    image: "/images/round-pillars/pillar-1.jpeg",
+    image: "/images/round-pillars/rpillar-1.jpeg",
   },
   {
     name: "Square Pillars",
@@ -35,7 +35,7 @@ const products = [
     image: "/images/square-pillars/pillar-1.jpeg",
   },
   {
-    name: "Gopurams",
+    name: "Mandapam",
     slug: "gopurams",
     type: "Temple & heritage",
     category: "temple",
@@ -50,6 +50,30 @@ const products = [
     number: "06",
     image: "/images/custom-stonework/work-1.jpeg",
   },
+  {
+  name: "Temple Works",
+  slug: "temple-works",
+  type: "Temple structures",
+  category: "temple",
+  number: "07",
+  image: "/images/temple-works/temple-1.jpeg",
+},
+{
+  name: "Tulasi",
+  slug: "tulasi",
+  type: "Garden feature",
+  category: "garden",
+  number: "08",
+  image: "/images/tulasi/tulasi-1.jpeg",
+},
+{
+  name: "Samadhi",
+  slug: "samadhi",
+  type: "Memorial stonework",
+  category: "architectural",
+  number: "09",
+  image: "/images/samadhi/samadhi-1.jpeg",
+},
 ];
 
 const filters = [

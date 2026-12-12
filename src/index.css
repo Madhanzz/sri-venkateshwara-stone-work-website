@@ -1282,3 +1282,14 @@ h1 em,h2 em { color:var(--rust); font-weight:500; }
     overflow: hidden;
   }
 }
+
+#shop .shop-product-image {
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
+
+#shop .shop-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

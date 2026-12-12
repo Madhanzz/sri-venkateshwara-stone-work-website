@@ -294,8 +294,8 @@ function HomePage() {
       <a href="https://wa.me/919515483370" target="_blank" rel="noreferrer">
         WhatsApp: +91 95154 83370
       </a>
-      <a href="mailto:hello@example.com">hello@example.com</a>
-      <span>Your City, India</span>
+      <a href="mailto:thestonebuzz@gmail.com">thestonebuzz@gmail.com</a>
+      <span>Kuppam, Chittoor District, Andhra Pradesh, India</span>
     </div>
   </div>
  <a
