@@ -16,6 +16,7 @@ const allowedOrigins = new Set([
   "http://127.0.0.1:5173",
   CLIENT_URL.replace(/\/+$/, ""),
   "https://sri-venkateshwara-stone-work.madhanleo9845.workers.dev",
+   "https://srivenkateshwarastonework.in",
 ]);
 
 app.use(
