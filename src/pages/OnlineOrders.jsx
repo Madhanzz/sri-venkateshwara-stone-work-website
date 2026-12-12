@@ -60,11 +60,14 @@ function OnlineOrders() {
   };
 
   try {
-    const response = await fetch("/api/orders", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(orderDetails),
-    });
+   const response = await fetch(
+  "https://sri-venkateshwara-stone-work-website.onrender.com/api/orders",
+  {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(orderDetails),
+  }
+);
 
     const result = await response.json();
 
