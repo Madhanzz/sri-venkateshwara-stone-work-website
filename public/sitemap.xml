@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://srivenkateshwarastonework.in/</loc>
-  </url>
-  <url>
-    <loc>https://srivenkateshwarastonework.in/work</loc>
-  </url>
-  <url>
-    <loc>https://srivenkateshwarastonework.in/shop</loc>
-  </url>
+  <url><loc>https://srivenkateshwarastonework.in/</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work</loc></url>
+
+  <url><loc>https://srivenkateshwarastonework.in/work/stone-benches</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/stone-pergolas</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/round-pillars</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/square-pillars</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/mandapam</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/custom-stonework</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/temple-works</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/tulasi</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/work/samadhi</loc></url>
+
+  <url><loc>https://srivenkateshwarastonework.in/shop</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/shop/stone-grinders</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/shop/stone-mortar</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/shop/garden-decor</loc></url>
+  <url><loc>https://srivenkateshwarastonework.in/shop/mini-statues</loc></url>
 </urlset>
