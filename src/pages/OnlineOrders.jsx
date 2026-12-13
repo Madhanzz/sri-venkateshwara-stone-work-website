@@ -289,6 +289,11 @@ function OnlineOrders() {
   {isSubmitting ? "Submitting..." : "Submit order request"}
   {!isSubmitting && <span>↗</span>}
 </button>
+{isSubmitting && (
+  <p className="shop-processing-message" role="status" aria-live="polite">
+    Your order is processing. Please wait…
+  </p>
+)}
           </form>
 
        {message && (
