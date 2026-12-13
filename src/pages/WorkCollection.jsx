@@ -36,11 +36,11 @@ const products = [
   },
   {
     name: "Mandapam",
-    slug: "gopurams",
+    slug: "mandapams",
     type: "Temple & heritage",
     category: "temple",
     number: "05",
-    image: "/images/gopurams/gopuram-1.jpg",
+    image: "/images/mandapams/mandapam-1.jpg",
   },
   {
     name: "Custom Stonework",
